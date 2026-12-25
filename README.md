@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=slice&color=0:0D1117,100:00C853&height=230&section=header&text=Hardik%20Yerne&fontSize=50&fontColor=ffffff&animation=fadeIn" width="100%" alt="Hardik Yerne" />
+<img src="https://capsule-render.vercel.app/api?type=rounded&color=0:0D1117,100:00C853&height=180&section=header&text=Hardik%20Yerne&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=50" width="100%" alt="Hardik Yerne" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=24&duration=3000&pause=600&color=00C853&center=true&vCenter=true&width=600&lines=Agentic+AI+%7C+LLMs+%7C+RAG;LangChain+%7C+LangGraph+%7C+MCP;Machine+Learning+%26+Deep+Learning;Building+end-to-end+AI+solutions;Exploring+MLOps+and+UI+Design" alt="Typing introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=24&duration=3000&pause=600&color=00873A&center=true&vCenter=true&width=600&lines=Agentic+AI+%7C+LLMs+%7C+RAG;LangChain+%7C+LangGraph+%7C+MCP;Machine+Learning+%26+Deep+Learning;Building+end-to-end+AI+solutions;Exploring+MLOps+and+UI+Design" alt="Typing introduction" />
 
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://instagram.com/hardik_yerne05)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hardik-yerne-a96440336)
@@ -115,11 +115,9 @@ flowchart LR
 
 ## `> git stats`
 
-<!-- Replace YOUR_USERNAME (2 places), then delete this line and the closing line below
 <div align="center">
-<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=github_dark&hide_border=true" alt="GitHub streak" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YOUR_USERNAME&theme=github_dark" alt="GitHub profile summary" />
+<img src="https://streak-stats.demolab.com?user=HardikYerne&theme=github_dark&hide_border=true" alt="GitHub streak" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=HardikYerne&theme=github_dark" alt="GitHub profile summary" />
 </div>
--->
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:00C853&height=100&section=footer" width="100%" alt="" />
