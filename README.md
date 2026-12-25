@@ -1,122 +1,41 @@
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rounded&color=0:0D1117,100:00C853&height=180&section=header&text=Hardik%20Yerne&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=50" width="100%" alt="Hardik Yerne" />
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=24&duration=3000&pause=600&color=00873A&center=true&vCenter=true&width=600&lines=Agentic+AI+%7C+LLMs+%7C+RAG;LangChain+%7C+LangGraph+%7C+MCP;Machine+Learning+%26+Deep+Learning;Building+end-to-end+AI+solutions;Exploring+MLOps+and+UI+Design" alt="Typing introduction" />
-
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://instagram.com/hardik_yerne05)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hardik-yerne-a96440336)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hardikyerne03@gmail.com)
-
-</div>
-
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:00FF66,100:0D1117&height=3&section=header" width="100%" alt="" />
-
-## `> whoami`
-
-I am a passionate AI learner who enjoys building real-world, end-to-end solutions with **Machine Learning, Deep Learning and Agentic AI**.
-
-```python
-class HardikYerne:
-    focus     = ["Machine Learning", "Deep Learning", "Agentic AI"]
-    agentic   = ["LLMs", "RAG", "LangChain", "LangGraph", "MCP"]
-    also      = ["System Design"]
-    exploring = ["MLOps", "UI Design"]
-    goal      = "Make AI models production-ready"
-```
-
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:00FF66,100:0D1117&height=3&section=header" width="100%" alt="" />
-
-## `> ls agentic-ai/`
-
-<div align="center">
-
-![LLMs](https://img.shields.io/badge/LLMs-0D1117?style=for-the-badge)
-![RAG](https://img.shields.io/badge/RAG-0D1117?style=for-the-badge)
-![LangChain](https://img.shields.io/badge/LangChain-0D1117?style=for-the-badge&logo=langchain&logoColor=00FF66)
-![LangGraph](https://img.shields.io/badge/LangGraph-0D1117?style=for-the-badge&logo=langgraph&logoColor=white)
-![MCP](https://img.shields.io/badge/MCP-0D1117?style=for-the-badge&logo=modelcontextprotocol&logoColor=white)
-![System Design](https://img.shields.io/badge/System%20Design-0D1117?style=for-the-badge)
-
-</div>
-
-| 🧠 LLMs & RAG | 🔗 Agents | 🏗️ System Design |
-|:---:|:---:|:---:|
-| Grounding model answers in real data | Multi-step workflows with LangChain, LangGraph and MCP | Designing scalable, reliable applications |
-
-<details open>
-<summary><b>⚙️ Click to see how an agentic RAG app works</b></summary>
-
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'primaryColor':'#0D1117','primaryTextColor':'#00FF66','primaryBorderColor':'#00C853','lineColor':'#00FF66'}}}%%
-flowchart LR
-    U([User]) --> A[LangGraph Agent]
-    A --> R[(RAG Knowledge Base)]
-    A --> T[MCP Tools]
-    R --> L[LLM]
-    T --> L
-    L --> O([Answer])
-```
-
-</details>
-
-
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:00FF66,100:0D1117&height=3&section=header" width="100%" alt="" />
-
-## `> cat tech-stack.txt`
-
-**Languages & Database**
-
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-
-<details>
-<summary><b>☁️ Cloud & Deployment (click to open)</b></summary>
-<br>
-
-
-![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white)
-![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase)
-![Render](https://img.shields.io/badge/Render-46E3B7.svg?style=for-the-badge&logo=render&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
-
-</details>
-
-<details>
-<summary><b>🛠️ Tools & Design (click to open)</b></summary>
-<br>
-
-
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white)
-![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
-
-</details>
-
-<!-- NEW SKILLS: move the badges you really know outside this comment
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white)
-![OpenCV](https://img.shields.io/badge/opencv-%235C3EE8.svg?style=for-the-badge&logo=opencv&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
--->
-
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:00FF66,100:0D1117&height=3&section=header" width="100%" alt="" />
-
-## `> git stats`
-
-<div align="center">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=HardikYerne&theme=github_dark" alt="GitHub profile summary" />
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:00C853&height=100&section=footer" width="100%" alt="" />
+name: Update GitHub stats
+on:
+  schedule:
+    - cron: "17 */3 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build stats card
+        env:
+          TOKEN: ${{ github.token }}
+          LOGIN: ${{ github.repository_owner }}
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.request
+          q = """query($login:String!){ user(login:$login){
+            contributionsCollection{ contributionCalendar{ totalContributions } }
+            repositories(privacy:PUBLIC, ownerAffiliations:OWNER){ totalCount } } }"""
+          body = json.dumps({"query": q, "variables": {"login": os.environ["LOGIN"]}}).encode()
+          req = urllib.request.Request("https://api.github.com/graphql", body,
+                {"Authorization": "bearer " + os.environ["TOKEN"]})
+          u = json.load(urllib.request.urlopen(req))["data"]["user"]
+          total = u["contributionsCollection"]["contributionCalendar"]["totalContributions"]
+          repos = u["repositories"]["totalCount"]
+          svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="600" height="140" font-family="monospace" text-anchor="middle">
+          <rect width="600" height="140" rx="12" fill="#0D1117"/>
+          <g font-size="36" fill="#00FF66"><text x="150" y="70">{total}</text><text x="450" y="70">{repos}</text></g>
+          <g font-size="14" fill="#ffffff"><text x="150" y="105">contributions in the last year</text><text x="450" y="105">public repositories</text></g>
+          </svg>'''
+          open("stats.svg", "w").write(svg)
+          PY
+      - name: Save if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add stats.svg
+          git diff --cached --quiet || (git commit -m "Update stats" && git push)
