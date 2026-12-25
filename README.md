@@ -1,14 +1,17 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4285F4,100:46E3B7&height=200&section=header&text=Hardik%20Yerne&fontSize=50&fontColor=ffffff&animation=fadeIn" width="100%" alt="Hardik Yerne" />
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:8A2BE2,100:00E5FF&height=230&stroke=00E5FF&strokeWidth=1&section=header&text=Hardik%20Yerne&fontSize=50&fontColor=ffffff&animation=twinkling" width="100%" alt="Hardik Yerne" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=4285F4&center=true&vCenter=true&width=600&lines=Agentic+AI+%7C+LLMs+%7C+RAG;LangChain+%7C+LangGraph+%7C+MCP;Machine+Learning+%26+Deep+Learning;Building+end-to-end+AI+solutions;Exploring+MLOps+and+UI+Design" alt="Typing introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=600&color=00E5FF&center=true&vCenter=true&width=600&lines=Agentic+AI+%7C+LLMs+%7C+RAG;LangChain+%7C+LangGraph+%7C+MCP;Machine+Learning+%26+Deep+Learning;Building+end-to-end+AI+solutions;Exploring+MLOps+and+UI+Design" alt="Typing introduction" />
 
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://instagram.com/hardik_yerne05)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hardik-yerne-a96440336)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hardikyerne03@gmail.com)
 
 </div>
+
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:8A2BE2,50:00E5FF,100:8A2BE2&height=3&section=header" width="100%" alt="" />
 
 ## 💫 About Me
 
@@ -22,6 +25,9 @@ class HardikYerne:
     exploring = ["MLOps", "UI Design"]
     goal      = "Make AI models production-ready"
 ```
+
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:8A2BE2,50:00E5FF,100:8A2BE2&height=3&section=header" width="100%" alt="" />
 
 ## 🤖 Agentic AI Toolkit
 
@@ -40,9 +46,11 @@ class HardikYerne:
 |:---:|:---:|:---:|
 | Grounding model answers in real data | Multi-step workflows with LangChain, LangGraph and MCP | Designing scalable, reliable applications |
 
-### ⚙️ How an agentic RAG app works
+<details open>
+<summary><b>⚙️ Click to see how an agentic RAG app works</b></summary>
 
 ```mermaid
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#1a1033','primaryTextColor':'#00E5FF','primaryBorderColor':'#8A2BE2','lineColor':'#00E5FF'}}}%%
 flowchart LR
     U([User]) --> A[LangGraph Agent]
     A --> R[(RAG Knowledge Base)]
@@ -52,6 +60,12 @@ flowchart LR
     L --> O([Answer])
 ```
 
+</details>
+
+
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:8A2BE2,50:00E5FF,100:8A2BE2&height=3&section=header" width="100%" alt="" />
+
 ## 💻 Tech Stack
 
 **Languages & Database**
@@ -60,20 +74,30 @@ flowchart LR
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
 ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
 
-**Cloud & Deployment**
+<details>
+<summary><b>☁️ Cloud & Deployment (click to open)</b></summary>
+<br>
+
 
 ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white)
 ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase)
 ![Render](https://img.shields.io/badge/Render-46E3B7.svg?style=for-the-badge&logo=render&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
 
-**Tools & Design**
+</details>
+
+<details>
+<summary><b>🛠️ Tools & Design (click to open)</b></summary>
+<br>
+
 
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
 ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white)
 ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
 ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
+
+</details>
 
 <!-- NEW SKILLS: move the badges you really know outside this comment
 ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
@@ -86,13 +110,16 @@ flowchart LR
 ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
 -->
 
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:8A2BE2,50:00E5FF,100:8A2BE2&height=3&section=header" width="100%" alt="" />
+
 ## 📊 GitHub Stats
 
 <!-- Replace YOUR_USERNAME (2 places), then delete this line and the closing line below
 <div align="center">
-<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YOUR_USERNAME&theme=tokyonight" alt="GitHub profile summary" />
+<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=radical&hide_border=true" alt="GitHub streak" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YOUR_USERNAME&theme=radical" alt="GitHub profile summary" />
 </div>
 -->
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4285F4,100:46E3B7&height=100&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8A2BE2,100:00E5FF&height=100&section=footer" width="100%" alt="" />
