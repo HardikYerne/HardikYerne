@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:8A2BE2,100:00E5FF&height=230&stroke=00E5FF&strokeWidth=1&section=header&text=Hardik%20Yerne&fontSize=50&fontColor=ffffff&animation=twinkling" width="100%" alt="Hardik Yerne" />
+<img src="https://capsule-render.vercel.app/api?type=slice&color=0:0D1117,100:00C853&height=230&section=header&text=Hardik%20Yerne&fontSize=50&fontColor=ffffff&animation=fadeIn" width="100%" alt="Hardik Yerne" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=600&color=00E5FF&center=true&vCenter=true&width=600&lines=Agentic+AI+%7C+LLMs+%7C+RAG;LangChain+%7C+LangGraph+%7C+MCP;Machine+Learning+%26+Deep+Learning;Building+end-to-end+AI+solutions;Exploring+MLOps+and+UI+Design" alt="Typing introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=24&duration=3000&pause=600&color=00C853&center=true&vCenter=true&width=600&lines=Agentic+AI+%7C+LLMs+%7C+RAG;LangChain+%7C+LangGraph+%7C+MCP;Machine+Learning+%26+Deep+Learning;Building+end-to-end+AI+solutions;Exploring+MLOps+and+UI+Design" alt="Typing introduction" />
 
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://instagram.com/hardik_yerne05)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hardik-yerne-a96440336)
@@ -11,9 +11,9 @@
 </div>
 
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:8A2BE2,50:00E5FF,100:8A2BE2&height=3&section=header" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:00FF66,100:0D1117&height=3&section=header" width="100%" alt="" />
 
-## 💫 About Me
+## `> whoami`
 
 I am a passionate AI learner who enjoys building real-world, end-to-end solutions with **Machine Learning, Deep Learning and Agentic AI**.
 
@@ -27,18 +27,18 @@ class HardikYerne:
 ```
 
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:8A2BE2,50:00E5FF,100:8A2BE2&height=3&section=header" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:00FF66,100:0D1117&height=3&section=header" width="100%" alt="" />
 
-## 🤖 Agentic AI Toolkit
+## `> ls agentic-ai/`
 
 <div align="center">
 
-![LLMs](https://img.shields.io/badge/LLMs-8A2BE2?style=for-the-badge)
-![RAG](https://img.shields.io/badge/RAG-FF6F61?style=for-the-badge)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white)
-![MCP](https://img.shields.io/badge/MCP-000000?style=for-the-badge&logo=modelcontextprotocol&logoColor=white)
-![System Design](https://img.shields.io/badge/System%20Design-0A7E8C?style=for-the-badge)
+![LLMs](https://img.shields.io/badge/LLMs-0D1117?style=for-the-badge)
+![RAG](https://img.shields.io/badge/RAG-0D1117?style=for-the-badge)
+![LangChain](https://img.shields.io/badge/LangChain-0D1117?style=for-the-badge&logo=langchain&logoColor=00FF66)
+![LangGraph](https://img.shields.io/badge/LangGraph-0D1117?style=for-the-badge&logo=langgraph&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-0D1117?style=for-the-badge&logo=modelcontextprotocol&logoColor=white)
+![System Design](https://img.shields.io/badge/System%20Design-0D1117?style=for-the-badge)
 
 </div>
 
@@ -50,7 +50,7 @@ class HardikYerne:
 <summary><b>⚙️ Click to see how an agentic RAG app works</b></summary>
 
 ```mermaid
-%%{init: {'theme':'base','themeVariables':{'primaryColor':'#1a1033','primaryTextColor':'#00E5FF','primaryBorderColor':'#8A2BE2','lineColor':'#00E5FF'}}}%%
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#0D1117','primaryTextColor':'#00FF66','primaryBorderColor':'#00C853','lineColor':'#00FF66'}}}%%
 flowchart LR
     U([User]) --> A[LangGraph Agent]
     A --> R[(RAG Knowledge Base)]
@@ -64,9 +64,9 @@ flowchart LR
 
 
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:8A2BE2,50:00E5FF,100:8A2BE2&height=3&section=header" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:00FF66,100:0D1117&height=3&section=header" width="100%" alt="" />
 
-## 💻 Tech Stack
+## `> cat tech-stack.txt`
 
 **Languages & Database**
 
@@ -111,15 +111,15 @@ flowchart LR
 -->
 
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:8A2BE2,50:00E5FF,100:8A2BE2&height=3&section=header" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:00FF66,100:0D1117&height=3&section=header" width="100%" alt="" />
 
-## 📊 GitHub Stats
+## `> git stats`
 
 <!-- Replace YOUR_USERNAME (2 places), then delete this line and the closing line below
 <div align="center">
-<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=radical&hide_border=true" alt="GitHub streak" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YOUR_USERNAME&theme=radical" alt="GitHub profile summary" />
+<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=github_dark&hide_border=true" alt="GitHub streak" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YOUR_USERNAME&theme=github_dark" alt="GitHub profile summary" />
 </div>
 -->
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8A2BE2,100:00E5FF&height=100&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:00C853&height=100&section=footer" width="100%" alt="" />
