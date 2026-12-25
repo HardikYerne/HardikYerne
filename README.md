@@ -116,7 +116,6 @@ flowchart LR
 ## `> git stats`
 
 <div align="center">
-<img src="https://streak-stats.demolab.com?user=HardikYerne&theme=github_dark&hide_border=true" alt="GitHub streak" />
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=HardikYerne&theme=github_dark" alt="GitHub profile summary" />
 </div>
 
