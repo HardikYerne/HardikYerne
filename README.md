@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4285F4,100:46E3B7&height=200&section=header&text=Hardik%20Yerne&fontSize=50&fontColor=ffffff&animation=fadeIn" width="100%" alt="Hardik Yerne" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=4285F4&center=true&vCenter=true&width=600&lines=Machine+Learning+%26+Deep+Learning+Learner;Building+end-to-end+AI+solutions;Exploring+MLOps+and+UI+Design" alt="Typing introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=4285F4&center=true&vCenter=true&width=600&lines=Agentic+AI+%7C+LLMs+%7C+RAG;LangChain+%7C+LangGraph+%7C+MCP;Machine+Learning+%26+Deep+Learning;Building+end-to-end+AI+solutions;Exploring+MLOps+and+UI+Design" alt="Typing introduction" />
 
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://instagram.com/hardik_yerne05)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hardik-yerne-a96440336)
@@ -12,11 +12,45 @@
 
 ## 💫 About Me
 
-I am a passionate Machine Learning and Deep Learning learner with a strong interest in building real-world, end-to-end AI solutions.
+I am a passionate AI learner who enjoys building real-world, end-to-end solutions with **Machine Learning, Deep Learning and Agentic AI**.
 
-- 🔭 Focusing full-time on **ML/DL concepts, model training and practical projects**
-- 🌱 Gradually exploring **UI design** and **MLOps** to make my models production-ready
-- 📫 Reach me at **hardikyerne03@gmail.com**
+```python
+class HardikYerne:
+    focus     = ["Machine Learning", "Deep Learning", "Agentic AI"]
+    agentic   = ["LLMs", "RAG", "LangChain", "LangGraph", "MCP"]
+    also      = ["System Design"]
+    exploring = ["MLOps", "UI Design"]
+    goal      = "Make AI models production-ready"
+```
+
+## 🤖 Agentic AI Toolkit
+
+<div align="center">
+
+![LLMs](https://img.shields.io/badge/LLMs-8A2BE2?style=for-the-badge)
+![RAG](https://img.shields.io/badge/RAG-FF6F61?style=for-the-badge)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-000000?style=for-the-badge&logo=modelcontextprotocol&logoColor=white)
+![System Design](https://img.shields.io/badge/System%20Design-0A7E8C?style=for-the-badge)
+
+</div>
+
+| 🧠 LLMs & RAG | 🔗 Agents | 🏗️ System Design |
+|:---:|:---:|:---:|
+| Grounding model answers in real data | Multi-step workflows with LangChain, LangGraph and MCP | Designing scalable, reliable applications |
+
+### ⚙️ How an agentic RAG app works
+
+```mermaid
+flowchart LR
+    U([User]) --> A[LangGraph Agent]
+    A --> R[(RAG Knowledge Base)]
+    A --> T[MCP Tools]
+    R --> L[LLM]
+    T --> L
+    L --> O([Answer])
+```
 
 ## 💻 Tech Stack
 
